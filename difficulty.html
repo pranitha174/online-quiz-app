@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Quiz — Select Difficulty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main-wrapper">
+    <section id="difficulty" class="screen active-screen">
+      <div class="container center-content">
+        <h2 id="diff-title">Choose Difficulty</h2>
+        <p id="diff-sub">Subject: <strong id="chosen-subject"></strong></p>
+        <div class="difficulty-grid">
+          <button class="difficulty-btn" data-diff="easy">Easy</button>
+          <button class="difficulty-btn" data-diff="medium">Medium</button>
+          <button class="difficulty-btn" data-diff="hard">Hard</button>
+        </div>
+        <button id="back-to-subjects" class="ghost-btn">← Back to Subjects</button>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

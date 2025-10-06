@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Quiz — Quiz Time</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main-wrapper">
+    <section id="quiz" class="screen active-screen">
+      <div class="container quiz-flex">
+        <div class="quiz-card">
+          <header class="quiz-header">
+            <div class="left-info">
+              <span class="subject-label" id="quiz-subject">Subject</span>
+              <span id="progress-text">Q 1 / 10</span>
+            </div>
+            <div class="timer-wrap">
+              <span id="timer-text">15s</span>
+              <div class="timer-bar-bg"><div id="timer-bar" class="timer-bar"></div></div>
+            </div>
+          </header>
+          <h2 id="question-title" class="question-title">Question text</h2>
+          <div id="answers" class="answers-grid" role="list"></div>
+          <div id="explanation" class="explanation hide"></div>
+          <div class="controls">
+            <button id="quit-btn" class="ghost-btn">Quit</button>
+            <button id="next-btn" class="primary-btn hide">Next →</button>
+          </div>
+        </div>
+        <aside class="info-card">
+          <div class="info-section">
+            <h3>Score</h3>
+            <div class="score-big"><span id="score-display">0</span>/<span id="total-display">0</span></div>
+          </div>
+          <div class="info-section">
+            <h3>Tips</h3>
+            <ul class="tips">
+              <li>Read each question carefully</li>
+              <li>Manage your time wisely</li>
+              <li>Eliminate wrong answers first</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section id="result" class="screen hide">
+      <div class="container center-content">
+        <h2 class="app-title">🎉 Quiz Completed!</h2>
+        <p class="result-score">Well done, <span id="result-user"></span>!</p>
+        <div class="score-circle">
+          <span id="score-percentage">0%</span>
+        </div>
+        <div class="score-summary">
+          <span class="score-number" id="final-score">0</span>
+          <span class="score-details" id="final-details">0 / 0 • 0%</span>
+        </div>
+        <p id="final-message" class="final-message"></p>
+        <div class="result-actions">
+          <button id="retry-btn" class="primary-btn">Retry Quiz</button>
+          <button id="new-subject-btn" class="primary-btn">Choose New Subject</button>
+          <button id="home-btn" class="ghost-btn">Back to Home</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Quiz — Select Subject</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="main-wrapper">
+    <section id="subjects" class="screen active-screen">
+      <div class="container center-content">
+        <h1 class="app-title">Select Your Subject</h1>
+        <p class="app-subtitle">Hello, <span id="user-greet"></span>! Pick a subject to quiz on.</p>
+        <div class="subject-grid" id="subject-grid">
+          <button class="subject-card" data-subject="physics">
+            <span class="subject-emoji">🧲</span>
+            <span class="subject-name">Physics</span>
+          </button>
+          <button class="subject-card" data-subject="chemistry">
+            <span class="subject-emoji">⚗️</span>
+            <span class="subject-name">Chemistry</span>
+          </button>
+          <button class="subject-card" data-subject="math">
+            <span class="subject-emoji">➗</span>
+            <span class="subject-name">Math</span>
+          </button>
+          <button class="subject-card" data-subject="biology">
+            <span class="subject-emoji">🧬</span>
+            <span class="subject-name">Biology</span>
+          </button>
+          <button class="subject-card" data-subject="cs">
+            <span class="subject-emoji">💻</span>
+            <span class="subject-name">Computer Science</span>
+          </button>
+          <button class="subject-card" data-subject="history">
+            <span class="subject-emoji">📜</span>
+            <span class="subject-name">History</span>
+          </button>
+        </div>
+        <button id="back-to-home" class="ghost-btn">← Back to Home</button>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
